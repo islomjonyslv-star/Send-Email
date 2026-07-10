@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Send Email</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>📧 Send Email</h1>
+        <p>EmailJS orqali email yuborish</p>
+
+        <form id="contact-form">
+
+            <input
+            type="text"
+            name="name"
+            placeholder="Ismingiz"
+            required>
+
+            <input
+            type="email"
+            name="toemail"
+            placeholder="Emailingiz"
+            required>
+
+            <input
+            type="text"
+            name="subject"
+            placeholder="Mavzu"
+            required>
+
+            <textarea
+            name="message"
+            placeholder="Xabaringiz..."
+            required></textarea>
+
+            <button type="submit">
+                Yuborish
+            </button>
+
+        </form>
+
+        <div id="status"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
